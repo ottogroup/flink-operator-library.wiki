@@ -27,6 +27,7 @@ The last attribute determines if an element is expected to exist at the referenc
 
 ```java
 new JSONContentReference(new String[]{"path","to","element"}, JsonContentType.INTEGER, true);
-`
+``
+
 
 	

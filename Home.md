@@ -1,0 +1,5 @@
+Welcome to the flink-operator-library wiki!
+
+Here you will find several information on how to use the operator library most efficiently. Therefore we provide next to detailed documentation a set of tutorials that showcase the integration.
+
+If any questions are left open feel free to get in contact with the authors referenced inside the [pom file](https://github.com/ottogroup/flink-operator-library/blob/master/pom.xml)

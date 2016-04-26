@@ -7,4 +7,4 @@ If any questions are left open feel free to get in contact with the authors refe
 # Tutorials
 
 # Documentation
-* [Describing references into JSON documents|JSON content references]
+* [Describing references into JSON documents](JSON content references)

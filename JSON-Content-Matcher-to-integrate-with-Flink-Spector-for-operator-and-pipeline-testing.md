@@ -1,1 +1,34 @@
-The [flink-spector project](https://github.com/ottogroup/flink-spector) provides
+The [flink-spector project](https://github.com/ottogroup/flink-spector) provides a library to ease testing of [Apache Flink](https://flink.apache.org) based operators and even complete processing pipelines. Next to straight forward message orders it offers support for out-of-order flows.
+
+As flink-spector tries to stay as close to the framework as possible it actually supports atomic types as well as tuples defined by flink itself. To integrate the operator library with flink-spector an extension was required to support the widely used JSON objects. 
+
+A complete example is included in [MatchJSONContentFlinkSpectorTest](https://github.com/ottogroup/flink-operator-library/blob/master/src/test/java/com/ottogroup/bi/streaming/testing/MatchJSONContentFlinkSpectorTest.java) and an excerpt is shown below
+
+```java
+
+ DataStream<JSONObject> jsonStream = 
+  createTestStreamWith(new JSONObject("{\"key1\":123}"))
+   .emit(new JSONObject("{\"key2\":\"test\"}"))
+   .emit(new JSONObject("{\"key3\":{\"key4\":0.122}}"))
+   .close();
+		
+ OutputMatcher<JSONObject> matcher = 
+  new MatchJSONContent()
+   .assertInteger("key1", Matchers.is(123))
+   .assertString("key2", Matchers.isIn(new String[]{"test","test1"}))
+   .assertDouble("key3.key4", Matchers.greaterThan(0.12))
+   .atLeastNOfThem(1)
+   .onAnyRecord();
+		
+ assertStream(jsonStream, matcher);
+```
+
+The test inserts three JSON objects into a stream and applies a set of matchers to ensure that the input is contained as defined. It defines three matchers:
+
+* assertInteger
+* assertString
+* assertDouble
+
+whereas at least one of them is expected to evaluate to true for each message. The matchers are applied to all messages inside the stream. 
+
+To learn more on how to use flink-spector see the [project wiki](https://github.com/ottogroup/flink-spector/wiki) which provides in-depth documentation and tutorials.

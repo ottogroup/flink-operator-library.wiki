@@ -9,4 +9,4 @@ If any questions are left open feel free to get in contact with the authors refe
 # Documentation
 * [Describing references into JSON documents](JSON content references)
 * [JSON processing utilities](JSON processing utilities)
-* [JSON Content Match - A flink-spector extension](JSON Content Match - A flink-spector extension)
+* [JSON Content Matcher to integrate flink-spector](JSON Content Match - A flink-spector extension)

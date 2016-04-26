@@ -19,3 +19,23 @@ protected abstract void run(final T configuration) throws Exception;
 which sets up and executes the flink pipeline. 
 
 To execute the application it is required to provide a JSON formatted configuration file which follows the structure as defined by the configuration class structure described above.
+
+# Example
+The following example shows how to implement a processing pipeline based on the runtime foundation
+
+```java
+public class LogProcessing extends StreamingAppRuntime<LogProcessingConfiguration> {
+
+  protected void run(LogProcessingConfiguration cfg) throws Exception {
+    StreamExecutionEnvironment env = getExecutionEnvironment();
+    env.enableCheckpointing();
+    DataStream<JSONObject> kafkaStream = env.addSource(kafkaSource);
+    DataStream<JSONObject> eventStream = kafkaStream.filter(new JsonContentFilter(cfg.getContentFilters()));
+    eventStream.addSink(elasticsearchSink);
+    env.execute(cfg.getApplicationName());
+  }
+
+  public static void main(String[] args) throws Exception {
+    new LogProcessing().run(args, System.out, LogProcessingConfiguration.class);
+  }
+```

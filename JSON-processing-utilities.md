@@ -15,20 +15,12 @@ utils.getTextFieldValue(jsonObject, new String[]{"path","to","content"});
 ## getTextFieldValue
 Extracts the value of a referenced field from a provided JSON object. The returned value is represented as string.
 
-### in: JSONObject
-The JSON object to read text content from
-
-### in: String[]
-The path pointing into the JSON object referencing the element to read the text content from
-
-### out: String
-The value found at the referenced location represented as string
-
-### ex: JSONException
-Thrown in case anything fails while accessing the JSON object
-
-### ex: IllegalArgumentException
-Thrown in case a required parameter value is missing
-
-### ex: NoSuchElementException
-Thrown in case the path does not point to an existing location
+in/out/ex|Type|Description
+---|---|---
+in|JSONObject| JSON object to read text content from
+in|String[]|Path pointing into the JSON object referencing the element to read content from
+in|boolean|Indicator if field is required to exist
+out|String|Value of referenced field represented as text
+ex|JSONException|Thrown if anything fails while accessing the JSON object
+ex|IllegalArgumentException|Thrown if a required parameter value is missing
+ex|NoSuchElementException|Thrown if the path does not point to an existing location

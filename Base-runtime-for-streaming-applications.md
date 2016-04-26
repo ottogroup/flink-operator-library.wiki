@@ -1,1 +1,1 @@
-The [StreamingAppRuntime](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/runtime/StreamingAppRuntime.java)
+The [StreamingAppRuntime](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/runtime/StreamingAppRuntime.java) class provides a base runtime to serve as foundation for [Apache Flink](https://flink.apache.org) based streaming applications.

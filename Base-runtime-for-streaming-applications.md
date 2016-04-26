@@ -18,3 +18,4 @@ protected abstract void run(final T configuration) throws Exception;
 
 which sets up and executes the flink pipeline. 
 
+To execute the application it is required to provide a JSON formatted configuration file which follows the structure as defined by the configuration class structure described above.

@@ -1,0 +1,1 @@
+As most operators deal with content inside JSON documents in one or another way the library provides a unified way to describe references towards these entities. The class [https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/JsonContentReference.java](com.ottogroup.bi.streaming.operator.json.JsonContentReference)

@@ -26,7 +26,18 @@ The last attribute determines if an element is expected to exist at the referenc
 # Example
 
 ```java
-new JSONContentReference(new String[]{"path","to","element"}, JsonContentType.INTEGER, true);
+new JSONContentReference(new String[]{"path","to","element"}, 
+     JsonContentType.INTEGER, true);
+```
+
+```json
+{
+  "path": {
+     "to": {
+        "element": 123
+     }
+  }
+}
 ```
 
 

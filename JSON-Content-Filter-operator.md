@@ -3,12 +3,12 @@ The [JSON content filter](https://github.com/ottogroup/flink-operator-library/bl
 
 Internally the filter is based on Hamcrest matchers http://hamcrest.org which allow to create pretty complex matcher hierarchies. The implementation tries to cover this complexity and provide features for creating filters like
 
-* messages must match AT LEAST two conditions of (A, B, C, D)
-* messages must match AT MOST two conditions of (A, B, C, D)
-* messages must match EXACTLY two conditions of (A, B, C, D)
-* messages must match ALL conditions of (A, B, C, D)
-* messages must match ANY conditions of (A, B, C, D) (similar to must match at least one)
-*  any AND combined conditions of the examples shown above ((AT LEAST one of (A, B, C)) AND (AT MOST two of (C, D, E)))
+* messages must match **AT LEAST** two conditions of (A, B, C, D)
+* messages must match **AT MOST** two conditions of (A, B, C, D)
+* messages must match **EXACTLY** two conditions of (A, B, C, D)
+* messages must match **ALL** conditions of (A, B, C, D)
+* messages must match **ANY** conditions of (A, B, C, D) (similar to must match at least one)
+* any **AND** combined conditions of the examples shown above ((AT LEAST one of (A, B, C)) AND (AT MOST two of (C, D, E)))
 
 Conditions are bound to selected fields referenced by a [Json Content Reference](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/JsonContentReference.java) located inside the [FieldConditionConfiguration](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/filter/cfg/FieldConditionConfiguration.java).
 

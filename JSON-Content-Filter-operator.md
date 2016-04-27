@@ -14,7 +14,7 @@ Conditions are bound to selected fields referenced by a [Json Content Reference]
 
 The filter configuration is split into two parts: field conditions and condition combiners. The first section lists conditions to be applied per field:
 ```json
- { ...
+ { 
    "fieldConditions" : {
     "f1" : {
       "contentRef" : {
@@ -26,7 +26,7 @@ The filter configuration is split into two parts: field conditions and condition
       "operator" : "IS",
       "value" : "test"
     }   
-   }..
+   }
  }
 ```
 

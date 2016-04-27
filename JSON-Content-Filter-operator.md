@@ -1,4 +1,3 @@
-# Introduction
 The [JSON content filter](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/filter/JsonContentFilter.java) provides an operator to filter an incoming JSON object for specific content. All non-matching messages are rejected, all messages that evaluate to true are passed on to the next Function for further processing. 
 
 Internally the filter is based on Hamcrest matchers http://hamcrest.org which allow to create pretty complex matcher hierarchies. The implementation tries to cover this complexity and provide features for creating filters like

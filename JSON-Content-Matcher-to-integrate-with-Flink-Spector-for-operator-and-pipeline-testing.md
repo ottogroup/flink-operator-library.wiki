@@ -41,6 +41,7 @@ To learn more on how to use flink-spector see the [project wiki](https://github.
 Applies a string assertion on a referenced content field 
 
 in/out/ex|Type|Description
+---|---|---
 in|String|Path to element whose content must be validated
 in|Matcher|Validation description
 out|MatchJSONContent|Reference to the current matcher instance
@@ -50,6 +51,7 @@ ex|IllegalArgumentException|Thrown in case required input is missing
 Applies an integer assertion on a referenced content field 
 
 in/out/ex|Type|Description
+---|---|---
 in|String|Path to element whose content must be validated
 in|Matcher|Validation description
 out|MatchJSONContent|Reference to the current matcher instance
@@ -59,6 +61,7 @@ ex|IllegalArgumentException|Thrown in case required input is missing
 Applies a boolean assertion on a referenced content field 
 
 in/out/ex|Type|Description
+---|---|---
 in|String|Path to element whose content must be validated
 in|Matcher|Validation description
 out|MatchJSONContent|Reference to the current matcher instance
@@ -68,6 +71,7 @@ ex|IllegalArgumentException|Thrown in case required input is missing
 Applies a double assertion on a referenced content field 
 
 in/out/ex|Type|Description
+---|---|---
 in|String|Path to element whose content must be validated
 in|Matcher|Validation description
 out|MatchJSONContent|Reference to the current matcher instance
@@ -77,6 +81,7 @@ ex|IllegalArgumentException|Thrown in case required input is missing
 Applies a timestamp/[date](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html) assertion on a referenced content field 
 
 in/out/ex|Type|Description
+---|---|---
 in|String|Path to element whose content must be validated
 in|Matcher|Validation description
 out|MatchJSONContent|Reference to the current matcher instance

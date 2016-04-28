@@ -3,7 +3,8 @@ This operator inserts static values into existing JSON documents. Its behavior i
 ```java
   List<Pair<JsonContentReference, Serializable>> values = new ArrayList<>();
   values.add(new ImmutablePair<JsonContentReference, Serializable>(
-       new JsonContentReference(new String[]{"valid"}, JsonContentType.STRING), "test"));		
+       new JsonContentReference(
+          new String[]{"valid"}, JsonContentType.STRING), "test"));		
   JsonStaticContentInsertion inserter = new JsonStaticContentInsertion(values);
 
   dataStream.map(inserter);

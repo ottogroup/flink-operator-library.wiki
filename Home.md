@@ -15,3 +15,4 @@ If any questions are left open feel free to get in contact with the authors refe
 * [JSON document backed key selector](JSON document backed key selector)
 * [JSON to CSV conversion operator](JSON to CSV conversion operator)
 * [Static content insertion into existing JSON documents](Static content insertion into existing JSON documents)
+* [Window-based JSON content aggregation](Window-based JSON content aggregation)

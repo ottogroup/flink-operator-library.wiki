@@ -1,4 +1,4 @@
-The JSON content aggregator operates on windowed data streams and aggregates values read from selected document paths. Which [aggregation methods](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/aggregate/ContentAggregator.java) are applied depends on the expected [field type](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/JsonContentType.java) (eg INTEGER, DOUBLE or STRING):
+The JSON content aggregator operates on windowed data streams and aggregates values read from selected document paths. Which [aggregation methods](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/aggregate/ContentAggregator.java) (min, max, avg, sum, count) are applied depends on the expected [field type](https://github.com/ottogroup/flink-operator-library/blob/master/src/main/java/com/ottogroup/bi/streaming/operator/json/JsonContentType.java) (eg INTEGER, DOUBLE or STRING):
 
 Content Type|Aggregation Methods
 ---|---

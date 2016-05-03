@@ -20,9 +20,6 @@ To add further ordering the results may be grouped by values found inside the re
          "sum": 55,
          "count": 5
       }
-      "value-2": {
-         
-      }
    }
 }
 ```

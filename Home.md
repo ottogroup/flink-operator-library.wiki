@@ -16,3 +16,4 @@ If any questions are left open feel free to get in contact with the authors refe
 * [JSON to CSV conversion operator](JSON to CSV conversion operator)
 * [Static content insertion into existing JSON documents](Static content insertion into existing JSON documents)
 * [Window-based JSON content aggregation](Window-based JSON content aggregation)
+* [Content mappers](Content Mappers)
